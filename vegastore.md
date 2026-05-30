@@ -1,0 +1,1 @@
+Vega Store will be a feature in VegaOS Open Beta (v0.9.0.0)
